@@ -1,0 +1,59 @@
+    body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        color: #111;
+        margin: 0;
+        padding: 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .container {
+        margin-top: 180px;
+        width: auto;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .top {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .date {
+        margin-top: 50px;
+        font-size: 5rem;
+        font-weight: 600;
+        line-height: 1.4;
+    }
+
+    .image-box {
+        flex: 0 0 550px;
+        height: 350px;
+        background: #e5e7eb;
+        border-radius: 12px;
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .image-box img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .description {
+        border-radius: 12px;
+        padding: 20px;
+        color: white;
+        font-size: 1rem;
+        line-height: 1.6;
+        color: black;
+        font-weight: 400;
+    }

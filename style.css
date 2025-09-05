@@ -1,0 +1,76 @@
+        body {
+        	font-family: Arial, sans-serif;
+        	background: linear-gradient(93deg, #e999db, #ab5f9e, #5d2b55);
+        	background-size: 180% 180%;
+        	animation: gradient-animation 3s ease infinite;
+        	padding: 20px;
+        }
+
+        @keyframes gradient-animation {
+        	0% {
+        		background-position: 0% 50%;
+        	}
+
+        	50% {
+        		background-position: 100% 50%;
+        	}
+
+        	100% {
+        		background-position: 0% 50%;
+        	}
+        }
+
+        div a {
+        	color: red;
+        	text-decoration: none;
+        	font-weight: bold;
+        }
+
+        h1 {
+        	text-align: center;
+        	margin-bottom: 40px;
+        }
+
+        .calendar {
+        	display: flex;
+        	flex-wrap: wrap;
+        	justify-content: center;
+        	gap: 30px;
+        }
+
+        .month {
+        	background: #fff;
+        	border: 1px solid #ccc;
+        	border-radius: 10px;
+        	padding: 15px;
+        	width: 350px;
+        }
+
+        .month h2 {
+        	text-align: center;
+        	margin-top: 0;
+        }
+
+        .days,
+        .dates {
+        	display: grid;
+        	grid-template-columns: repeat(7, 1fr);
+        	text-align: center;
+        	margin-top: 10px;
+        }
+
+        .days div {
+        	font-weight: bold;
+        	background: #c2bfbf;
+        	margin: 5px;
+        	padding: 5px;
+        	border-radius: 4px;
+        }
+
+        .dates div {
+        	padding: 5px;
+        }
+
+        .empty {
+        	visibility: hidden;
+        }
